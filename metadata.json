@@ -1,0 +1,13 @@
+{
+  "name": "Remix: MirrorLink",
+  "description": "Real-time screen mirroring between iPhones and devices using WebRTC.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "Real-time synchronization",
+    "WebRTC Screen Sharing"
+  ]
+}
